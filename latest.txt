@@ -1,1 +1,1 @@
-1.386 4537728 table-dial-1.386.bin
+1.387 4537888 table-dial-1.387.bin

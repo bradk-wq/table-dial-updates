@@ -1,1 +1,1 @@
-1.501 4945184 table-dial-1.501.bin
+1.502 4945472 table-dial-1.502.bin

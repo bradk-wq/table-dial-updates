@@ -1,1 +1,1 @@
-1.479 4835104 table-dial-1.479.bin
+1.480 4840592 table-dial-1.480.bin

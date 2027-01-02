@@ -1,1 +1,1 @@
-1.511 4978624 table-dial-1.511.bin
+1.512 4979152 table-dial-1.512.bin
